@@ -74,6 +74,14 @@
   poster: /images/home/area-heat-transfer-poster.jpg
   summary: A reinforcement-learning controller (PPO) that changes the bottom-wall temperature to control Rayleigh–Bénard convection, coupling OpenFOAM with Python.
 
+- card: Robust PCA for corrupted flow data
+  url: /research/rpca-denoising/
+  venue: Self-directed project
+  thumb: /images/rpca/rpca-topic-poster.jpg
+  video: /images/rpca/rpca-topic.mp4
+  poster: /images/rpca/rpca-topic-poster.jpg
+  summary: Separating a corrupted cylinder wake into a low-rank flow and a sparse matrix of outliers with robust principal component analysis, which recovers clean POD modes and DMD eigenvalues.
+
 - card: Sparse and physics-informed flow reconstruction
   url: /research/sparse-pinns/
   venue: Self-directed project

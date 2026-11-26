@@ -19,6 +19,7 @@
   projects:
     - /research/porous-flow/
     - /research/rl-convection/
+    - /research/rpca-denoising/
     - /research/sparse-pinns/
     - /research/pod-dmd/
 
