@@ -35,26 +35,27 @@ layout: default
   <div class="skills">
     <div>
       <h3>Software</h3>
-      <p>OpenFOAM (C++), Basilisk, Ansys Fluent and Icepak, Simcenter FloTHERM, COMSOL, MODFLOW, PorePy, MOOSE,
-        SolidWorks, ParaView, Inkscape, MATLAB</p>
+      <p>OpenFOAM (C++), Basilisk, Ansys Fluent and Icepak, Simcenter FloTHERM, COMSOL, MOOSE, SolidWorks, FreeCAD,
+        Gmsh, ANSYS ICEM CFD, ParaView, Inkscape</p>
     </div>
     <div>
       <h3>Scientific machine learning</h3>
       <p>Fourier neural operators, physics-informed neural networks, reinforcement learning, model predictive control,
-        POD and DMD, sparse sensing, Kalman filtering, uncertainty and sensitivity analysis</p>
+        POD and DMD, sparse sensing, Kalman filtering, Monte Carlo simulation, uncertainty and sensitivity analysis</p>
+    </div>
+    <div>
+      <h3>Optimization</h3>
+      <p>LP and MILP problems (Pyomo; Gurobi, HiGHS), linearization of nonlinear constraints, parameter estimation,
+        scenario analysis</p>
     </div>
     <div>
       <h3>Programming and data</h3>
-      <p>Python, MATLAB, pandas, NumPy, PyTorch, scikit-learn</p>
-    </div>
-    <div>
-      <h3>Version control and scripting</h3>
-      <p>Git, GitHub, Bash scripting</p>
+      <p>Python, C++, MATLAB, pandas, NumPy, PyTorch, scikit-learn, Git, GitHub, Bash scripting</p>
     </div>
     <div>
       <h3>Experiments and measurements</h3>
-      <p>Flow-cell experiments, flow visualization, PIV, rheometry, laser engraving, depth measurement with an Alicona
-        InfiniteFocus G6, Carbopol preparation</p>
+      <p>Laboratory testing and data analysis, test-rig fabrication and calibration, flow-cell experiments, flow
+        visualization, PIV, rheometry, laser engraving, optical 3D surface metrology</p>
     </div>
   </div>
 </section>
@@ -65,59 +66,66 @@ layout: default
     <div class="tl-item">
       <p class="tl-date">Jun 2026 &ndash; present</p>
       <div>
-        <h3>Research Scientist, McMaster University</h3>
-        <p class="tl-project"><em>Controlling contaminant removal in porous media with an unknown permeability field.</em>
+        <h3>Researcher, McMaster University</h3>
+        <p class="tl-project"><em>Contaminant removal in heterogeneous porous media with unknown permeability.</em>
           In a five-spot Hele-Shaw cell with an unknown permeability field, clean fluid is injected at the centre and
           pushes the contaminant towards four corner outlets that can each be opened or closed. The permeability field is
           inferred from sparse sensor data, while the injection rate and the open or closed state of each outlet are
           controlled to remove the initial contamination with as little clean fluid as possible.</p>
         <ul class="tl-bullets">
           <li>Developed an OpenFOAM solver for multiphase Darcy flow in a medium with a heterogeneous permeability field.</li>
-          <li>Fabricated a five-spot Hele-Shaw cell with a heterogeneous permeability field by laser engraving, and ran
-            calibration tests for engraving accuracy.</li>
-          <li>Developed a numerical model problem and generated a dataset on HPC to train a Fourier neural operator as a
-            fast solver.</li>
-          <li>Developed a physics-informed geology estimator that reconstructs the unknown permeability field from sparse
-            sensor data.</li>
+          <li>Fabricated a Hele-Shaw cell with a heterogeneous permeability field by laser engraving, and ran calibration
+            tests.</li>
+          <li>Developed a numerical model problem and generated a dataset on HPC to train a Fourier neural operator.</li>
+          <li>Implemented a physics-informed geology estimator to reconstruct the unknown permeability field from sparse
+            data.</li>
+          <li>Trained a reinforcement-learning controller that adjusts the outlet flow rates to improve contaminant
+            removal.</li>
         </ul>
         <p class="tl-project"><em>Radionuclide release from TRISO nuclear fuel.</em> TRISO fuel particles are designed
           to hold fission products inside their coating layers. This ongoing project builds an open, reduced-order model
           of how radionuclides are released from the particles and move through the surrounding fuel matrix. The
           particle and matrix models are coupled, so each one affects the other.</p>
         <ul class="tl-bullets">
-          <li>Developing a Canadian coupled particle-matrix nuclear solver in PorePy that covers the Bateman and depletion equations,
-            diffusion, retention and decay through the coating layers, a pressure-driven SiC failure model, and explicit cracks and gaps in a 3D graphite and
-            ceramic matrix, and reporting progress to NSERC every month.</li>
+          <li>Developing a PorePy solver for radionuclide diffusion, retention and decay through the fuel coating
+            layers.</li>
           <li>Qualified the fuel model over particle populations with Monte Carlo uncertainty and sensitivity
             analysis.</li>
-          <li>Simulated a coupled thermal-hydraulic-mechanical-chemical (THMC) repository model for SMR fuels in MOOSE,
-            covering heat transport, gas migration and reactive transport, with verification and validation.</li>        </ul>
+        </ul>
       </div>
     </div>
     <div class="tl-item">
-      <p class="tl-date">Aug 2025 &ndash; Jun 2026</p>
+      <p class="tl-date">Jan 2026 &ndash; Jun 2026</p>
       <div>
-        <h3>Industrial Research Engineer, Concordia University, SINTEF &amp; Jagtech</h3>
-        <p class="tl-project"><em>Optimizing pressure drop and mixing for conditioning oil-based drilling fluids in a
-          Dual Shear Gun system.</em> Oil-based drilling fluids are viscoplastic and must be conditioned during offshore
+        <h3>Mitacs R&amp;D Research Scientist, SINTEF &amp; Jagtech (Norway)</h3>
+        <p class="tl-project"><em>Optimizing droplet breakup and mixing in a Dual Shear Gun for drilling-fluid
+          conditioning.</em> Oil-based drilling fluids are viscoplastic and must be conditioned during offshore
           drilling so that their rheology and dispersion stay stable. The Dual Shear Gun is a proposed compact,
           high-throughput device for fast conditioning: the fluid is sheared hard in a nozzle and then mixed by jets
           downstream. The goal was to optimize the pressure drop along the nozzle and the placement of the mixing jets to
           minimize energy consumption.</p>
         <ul class="tl-bullets">
-          <li>Developed model problems for the nozzle and the mixing chamber.</li>
-          <li>Developed a RANS turbulence model for viscoplastic fluids and validated it against DNS data.</li>
+          <li>Built CFD model problems of the nozzle and the mixing chamber.</li>
+          <li>Implemented a RANS turbulence model for viscoplastic fluids in OpenFOAM and validated it against DNS
+            data.</li>
           <li>Related turbulent stresses to a local maximum stable droplet size using the Kolmogorov&ndash;Hinze
             framework.</li>
-          <li>Proposed an iterative, flow-weighted model that tracks how the droplet-size distribution evolves over
-            successive circulations through the nozzle.</li>
+          <li>Proposed an iterative model that tracks how the droplet-size distribution evolves over successive
+            circulations.</li>
           <li>Reduced the droplet size by more than a factor of ten and made it more uniform, which makes the fluid more
             stable.</li>
-          <li>Proposed an optimized nozzle distance that increases mixing by 50% compared with the initial design.</li>
-          <li>Experiments agreed with the numerical predictions.</li>
+          <li>Identified an optimized nozzle distance that increases mixing by 50% compared with the initial design.</li>
+          <li>Validated the models against the partners' laboratory test data; experiments agreed with the numerical
+            predictions.</li>
         </ul>
-        <p class="tl-project"><em>Buoyancy-driven melting in phase-change materials with embedded heat spreaders.</em>
-          Phase-change materials (PCMs) are used for thermal management in photovoltaic panels and electronic cooling
+      </div>
+    </div>
+    <div class="tl-item">
+      <p class="tl-date">Jun 2025 &ndash; Dec 2025</p>
+      <div>
+        <h3>Researcher, Concordia University</h3>
+        <p class="tl-project"><em>Passive electronics cooling with phase-change materials and embedded heat
+          spreaders.</em> Phase-change materials (PCMs) are used for thermal management in photovoltaic panels and electronic cooling
           devices, but much of their latent heat goes unused because natural convection in the melted PCM is weak. I built a
           simplified benchmark that is heated from the top and insulated at the bottom, so heat cannot leave the system
           and has to be redistributed inside the material. The project studied how high-conductivity inserts improve
@@ -125,24 +133,31 @@ layout: default
         <ul class="tl-bullets">
           <li>Developed an enthalpy-based conjugate heat-transfer and melting solver in OpenFOAM
             (<a href="https://github.com/MRDanesh/conjugateMeltingFOAM" target="_blank" rel="noopener noreferrer">code on GitHub</a>).</li>
-          <li>Tested several conductor layouts and measured how they change latent heat use and the onset of
-            buoyancy-driven flow in the melted PCM.</li>
+          <li>Tested conductor layouts and their effect on latent heat use and buoyancy-driven flow in the melted PCM.</li>
           <li>Found conductor layouts that lower the hot-side temperature and make melting more uniform.</li>
-          <li>Increased heat transfer efficiency by 200% with the best conductor layout.</li>        </ul>
+          <li>Increased heat transfer efficiency by 200% with the best conductor layout.</li>
+        </ul>
+        <p class="tl-project"><em>Controlling convective heat transfer with reinforcement learning.</em></p>
+        <ul class="tl-bullets">
+          <li>Coupled a custom OpenFOAM solver with a PPO agent that changes only the temperature pattern of the heated
+            plate.</li>
+          <li>Reduced heat transfer by about 50% at both Rayleigh numbers tested.</li>
+        </ul>
       </div>
     </div>
     <div class="tl-item">
       <p class="tl-date">2019 &ndash; 2025</p>
       <div>
         <h3>PhD in Mechanical Engineering, Concordia University</h3>
-        <p>Mixing dynamics in yield-stress fluids, with Dr. Ida Karimfazli.</p>
+        <p>Thesis: Mixing dynamics in yield-stress fluids, with Dr. Ida Karimfazli.</p>
       </div>
     </div>
     <div class="tl-item">
       <p class="tl-date">2013 &ndash; 2019</p>
       <div>
         <h3>MASc, Amirkabir University of Technology; BSc, University of Tabriz</h3>
-        <p>Mechanical engineering; two-phase flows of yield-stress fluids and water, and mixed convection.</p>
+        <p>Mechanical engineering. MASc thesis on the numerical study of transporting waxy crude oils; BSc thesis on
+          mixed convection heat transfer in a cavity.</p>
       </div>
     </div>
   </div>
