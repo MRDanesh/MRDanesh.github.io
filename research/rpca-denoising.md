@@ -3,6 +3,7 @@ layout: project
 title: Robust PCA for Denoising Corrupted Flow Fields
 permalink: /research/rpca-denoising/
 math: true
+code: https://github.com/MRDanesh/RPCA_denoising
 glance:
   problem: "Experimental flow fields such as PIV contain outliers and missing vectors that ruin POD and DMD."
   role: "Self-directed re-implementation of Scherl et al., Phys. Rev. Fluids 5, 054401 (2020)."

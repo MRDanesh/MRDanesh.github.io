@@ -9,7 +9,7 @@
   snap: /images/home/snap-data-driven.jpg
   video: /images/home/area-data-driven.mp4
   poster: /images/home/area-data-driven-poster.jpg
-  snap_alt: OpenFOAM concentration field next to the Fourier neural operator prediction
+  snap_alt: Cylinder wake reconstructed from eight sensors with sparse regression
   intro: >-
     Full simulations are often too slow to run inside a control loop, and in practice we only see a flow
     through a few sensors. I use scientific machine learning and reduced-order models to predict and
