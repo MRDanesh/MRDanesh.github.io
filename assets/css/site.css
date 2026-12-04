@@ -82,8 +82,8 @@ main p { margin: 0 0 16px; }
 /* ---------- Home: research topics ---------- */
 .areas-4 {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 20px;
   margin-top: 30px;
 }
 .area-title {

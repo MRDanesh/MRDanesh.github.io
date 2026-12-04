@@ -97,3 +97,19 @@
   video: /images/project-videos/pod-dmd.mp4
   poster: /images/project-videos/pod-dmd-poster.jpg
   summary: Predicting a periodic cylinder wake with two interpretable reduced-order models, POD with oscillator coefficients and rank-4 DMD.
+
+- card: Subgrid-scale models in channel flow
+  url: /research/les-channel/
+  venue: Graduate course project, large-eddy simulation
+  thumb: /images/turbulence/channel-topic-poster.jpg
+  video: /images/turbulence/channel-topic.mp4
+  poster: /images/turbulence/channel-topic-poster.jpg
+  summary: An a priori test of the static and dynamic Smagorinsky models on filtered DNS of turbulent channel flow, including the backscatter of energy that neither model can predict.
+
+- card: Large-eddy simulation of Burgers turbulence
+  url: /research/les-burgers/
+  venue: Graduate course project, large-eddy simulation
+  thumb: /images/turbulence/burgers-topic-poster.jpg
+  video: /images/turbulence/burgers-topic.mp4
+  poster: /images/turbulence/burgers-topic-poster.jpg
+  summary: DNS and LES of the stochastically forced Burgers equation, comparing static Smagorinsky, dynamic Smagorinsky and dynamic Wong–Lilly models against filtered DNS.

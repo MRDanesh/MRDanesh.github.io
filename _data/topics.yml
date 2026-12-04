@@ -73,3 +73,20 @@
   projects:
     - /research/porous-flow/
     - /research/triso/
+
+- slug: turbulence
+  title: Turbulence
+  page_title: Turbulence modelling and large-eddy simulation
+  url: /research/turbulence/
+  snap: /images/turbulence/channel-topic-poster.jpg
+  video: /images/turbulence/channel-topic.mp4
+  poster: /images/turbulence/channel-topic-poster.jpg
+  snap_alt: Streamwise velocity fluctuations in cross-stream planes of a turbulent channel flow
+  intro: >-
+    Most engineering flows are turbulent, and resolving every eddy is far too expensive. Large-eddy
+    simulation resolves the large eddies and models the effect of the small ones. I test subgrid-scale
+    models against filtered direct numerical simulations, both a priori on turbulent channel flow and
+    a posteriori inside a solver for Burgers turbulence, to see where they work and where they fail.
+  projects:
+    - /research/les-channel/
+    - /research/les-burgers/
