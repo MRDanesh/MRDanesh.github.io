@@ -113,3 +113,35 @@
   video: /images/turbulence/burgers-topic.mp4
   poster: /images/turbulence/burgers-topic-poster.jpg
   summary: DNS and LES of the stochastically forced Burgers equation, comparing static Smagorinsky, dynamic Smagorinsky and dynamic Wong–Lilly models against filtered DNS.
+
+- card: Mixed convection in an inclined lid-driven cavity
+  url: /research/cfd-mixed-convection/
+  venue: Graduate course project, computational fluid dynamics, Amirkabir University of Technology
+  thumb: /images/numerical/mc-topic-poster.jpg
+  video: /images/numerical/mc-topic.mp4
+  poster: /images/numerical/mc-topic-poster.jpg
+  summary: A stream function–vorticity finite-difference solver for a heated, tilted lid-driven cavity.
+
+- card: Developing flow and heat transfer in a pipe
+  url: /research/cfd-pipe-flow/
+  venue: Graduate course project, computational fluid dynamics, Amirkabir University of Technology
+  thumb: /images/numerical/pipe-topic-poster.jpg
+  video: /images/numerical/pipe-topic.mp4
+  poster: /images/numerical/pipe-topic-poster.jpg
+  summary: An axisymmetric finite-volume solver on a staggered grid with SIMPLE and SIMPLEC for heated pipe flow.
+
+- card: Compressible lid-driven cavity and shock tube
+  url: /research/fdm-compressible/
+  venue: Graduate course assignment, finite difference methods in CFD, Concordia University
+  thumb: /images/numerical/hw4-topic-poster.jpg
+  video: /images/numerical/hw4-topic.mp4
+  poster: /images/numerical/hw4-topic-poster.jpg
+  summary: A compressible Navier–Stokes solver for cavity flow, and a Roe finite-volume solver for the Sod shock tube.
+
+- card: High-order finite differences and time integration
+  url: /research/fdm-high-order/
+  venue: Graduate course assignment, finite difference methods in CFD, Concordia University
+  thumb: /images/numerical/hw3-topic-poster.jpg
+  video: /images/numerical/hw3-topic.mp4
+  poster: /images/numerical/hw3-topic-poster.jpg
+  summary: Explicit and implicit time integrators, and second- against fourth-order differences, on problems with exact solutions.

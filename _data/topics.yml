@@ -90,3 +90,21 @@
   projects:
     - /research/les-channel/
     - /research/les-burgers/
+
+- slug: numerical-methods
+  title: Numerical methods
+  page_title: Numerical methods for fluid flow and heat transfer
+  url: /research/numerical-methods/
+  snap: /images/numerical/hw3-topic-poster.jpg
+  video: /images/numerical/hw3-topic.mp4
+  poster: /images/numerical/hw3-topic-poster.jpg
+  snap_alt: Density contours of an isentropic vortex carried through a periodic box with fourth-order central differences
+  intro: >-
+    Solvers I wrote from scratch in two graduate CFD courses: finite differences for
+    incompressible and compressible flow, a SIMPLE finite-volume solver, and a Roe-type Riemann
+    solver for shocks, each checked against exact solutions or benchmark data.
+  projects:
+    - /research/cfd-mixed-convection/
+    - /research/cfd-pipe-flow/
+    - /research/fdm-compressible/
+    - /research/fdm-high-order/
