@@ -4,7 +4,7 @@ title: Rayleigh-Bénard Convection Control by Reinforcement Learning
 permalink: /research/rl-convection/
 glance:
   problem: "Reduce the heat transfer of Rayleigh–Bénard convection by changing only the heater pattern."
-  role: "Self-directed project; solver, RL framework, and training."
+  role: "Researcher at Concordia University (2025); built the solver, the RL framework and the training pipeline."
   methods: "Custom OpenFOAM 9 solver, Python and PyTorch, PPO with 64 parallel simulations."
   outcome: "About 50% lower Nusselt number at both Rayleigh numbers tested."
 code: https://github.com/MRDanesh/pyOpenFoam

@@ -28,8 +28,8 @@
   page_title: Mixing of complex fluids
   url: /research/mixing/
   snap: /images/home/snap-mixing.jpg
-  video: /images/home/area-mixing.mp4
-  poster: /images/home/area-mixing-poster.jpg
+  video: /images/home/area-mixing-half.mp4
+  poster: /images/home/area-mixing-half-poster.jpg
   snap_alt: Dye concentration around a moving stirrer in a yield-stress fluid
   intro: >-
     Many industrial fluids, such as pastes, drilling muds, and polymer solutions, do not flow like water,
@@ -37,9 +37,9 @@
     viscosity, and colliding jets control where and how fast fluids mix, using simplified model problems
     that keep the essential physics.
   projects:
+    - /research/jet-emulsion/
     - /research/yield-stress-mixing/
     - /research/heterogeneous-mixing/
-    - /research/jet-emulsion/
 
 - slug: heat-transfer
   title: Heat transfer
@@ -108,3 +108,20 @@
     - /research/cfd-pipe-flow/
     - /research/fdm-compressible/
     - /research/fdm-high-order/
+
+- slug: multiphase
+  title: Multiphase flows
+  page_title: Multiphase flows and droplet dynamics
+  url: /research/multiphase/
+  snap: /images/home/area-multiphase-poster.jpg
+  video: /images/home/area-multiphase.mp4
+  poster: /images/home/area-multiphase-poster.jpg
+  snap_alt: Central counter-jet rising from a viscoelastic hollow droplet after impact on a surface
+  intro: >-
+    Many industrial flows carry two fluids at once, from oil and water in pipelines to droplets in
+    coatings and sprays. I study how the interface between the fluids moves and breaks up, and how
+    non-Newtonian properties such as wax content and viscoelasticity change the flow, using both
+    simulations and high-speed experiments.
+  projects:
+    - /research/hollow-droplets/
+    - /research/core-annular/

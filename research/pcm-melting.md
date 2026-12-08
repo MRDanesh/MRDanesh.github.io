@@ -4,9 +4,9 @@ title: Buoyancy-Driven Melting in Phase-Change Materials With Embedded Heat Spre
 permalink: /research/pcm-melting/
 glance:
   problem: "Phase-change materials melt unevenly and waste latent heat in thermal management."
-  role: "Solver development and the conductor design study."
+  role: "Researcher at Concordia University (2025); built the solver and ran the conductor design study."
   methods: "Enthalpy-based conjugate heat-transfer and melting solver in OpenFOAM."
-  outcome: "Design insights for conductor layouts that lower the hot-side temperature; paper in preparation."
+  outcome: "Conductor layouts that lower the hot-side temperature and increase heat transfer efficiency by 200% in the best case."
 code: https://github.com/MRDanesh/conjugateMeltingFOAM
 ---
 

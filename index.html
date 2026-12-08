@@ -186,11 +186,3 @@ layout: default
     </article>
   </div>
 </section>
-
-<section class="all-projects">
-  <h2>All projects</h2>
-  <ul>
-    {% for p in site.data.projects %}<li><a href="{{ p.url | relative_url }}">{{ p.card }}</a></li>
-    {% endfor %}
-  </ul>
-</section>

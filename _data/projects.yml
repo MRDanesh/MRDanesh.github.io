@@ -22,7 +22,7 @@
 
 - card: Mixing in yield-stress fluids
   url: /research/yield-stress-mixing/
-  venue: Journal of Fluid Mechanics, 2025
+  venue: PhD research, Concordia University
   thumb: /images/thumbs/yield-stress-mixing.jpg
   video: /images/project-videos/yield-stress-mixing-single.mp4
   poster: /images/project-videos/yield-stress-mixing-single-poster.jpg
@@ -30,7 +30,7 @@
 
 - card: Mixing in heterogeneous fluids
   url: /research/heterogeneous-mixing/
-  venue: Journal of Non-Newtonian Fluid Mechanics, 2024
+  venue: PhD research, Concordia University
   thumb: /images/thumbs/heterogeneous-mixing.jpg
   video: /images/project-videos/heterogeneous-mixing-single.mp4
   poster: /images/project-videos/heterogeneous-mixing-single-poster.jpg
@@ -38,7 +38,7 @@
 
 - card: Jet collision and emulsion quality
   url: /research/jet-emulsion/
-  venue: OMAE 2026, with SINTEF
+  venue: "R&D project with SINTEF & Jagtech, 2026"
   thumb: /images/thumbs/jet-emulsion.jpg
   video: /images/project-videos/jet-emulsion-single.mp4
   poster: /images/project-videos/jet-emulsion-single-poster.jpg
@@ -46,7 +46,7 @@
 
 - card: Melting in phase-change materials
   url: /research/pcm-melting/
-  venue: In preparation
+  venue: Research project, Concordia University, 2025
   thumb: /images/thumbs/pcm-melting.jpg
   video: /images/project-videos/pcm-melting.mp4
   poster: /images/project-videos/pcm-melting-poster.jpg
@@ -54,7 +54,7 @@
 
 - card: Viscoelastic hollow droplets
   url: /research/hollow-droplets/
-  venue: Physics of Fluids, 2026
+  venue: Research project, Concordia University
   thumb: /images/thumbs/hollow-droplets.jpg
   video: /images/project-videos/hollow-droplets.mp4
   poster: /images/project-videos/hollow-droplets-poster.jpg
@@ -62,13 +62,13 @@
 
 - card: Waxy crude oil transport
   url: /research/core-annular/
-  venue: Chemical Engineering Research and Design, 2020
+  venue: MASc research, Amirkabir University of Technology
   thumb: /images/thumbs/core-annular.jpg
   summary: 3D simulations of waxy crude oil and water in core-annular and stratified regimes through inclined pipes with a gradual expansion.
 
 - card: Convection control by reinforcement learning
   url: /research/rl-convection/
-  venue: Self-directed project
+  venue: Research project, Concordia University, 2025
   thumb: /images/thumbs/rl-convection-controlled.jpg
   video: /images/home/area-heat-transfer.mp4
   poster: /images/home/area-heat-transfer-poster.jpg
