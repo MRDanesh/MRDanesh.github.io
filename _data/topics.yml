@@ -125,3 +125,17 @@
   projects:
     - /research/hollow-droplets/
     - /research/core-annular/
+
+- slug: optimization
+  title: Optimization
+  page_title: Optimization and scheduling
+  url: /research/optimization/
+  snap: /images/optimization/hydro-thumb.png
+  snap_alt: Electricity price and reservoir storage over one week of optimized hydropower scheduling
+  intro: >-
+    Many engineering decisions are on/off choices tied together over time: when to start a machine,
+    how long to keep it running, and how to share a limited resource between hours. I write these
+    problems as linear and mixed-integer programs, linearize the nonlinear physics so a solver can
+    handle it, and test the result on real data and against simple benchmarks.
+  projects:
+    - /research/hydro-scheduling/

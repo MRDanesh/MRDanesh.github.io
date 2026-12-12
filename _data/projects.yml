@@ -145,3 +145,9 @@
   video: /images/numerical/hw3-topic.mp4
   poster: /images/numerical/hw3-topic-poster.jpg
   summary: Explicit and implicit time integrators, and second- against fourth-order differences, on problems with exact solutions.
+
+- card: Hydropower scheduling with MILP
+  url: /research/hydro-scheduling/
+  venue: Self-directed project
+  thumb: /images/optimization/hydro-thumb.png
+  summary: Weekly scheduling of a small hydro plant with a reservoir and two turbines in the Ontario day-ahead market, written as a mixed-integer linear program and tested on real prices and river flows.

@@ -86,9 +86,8 @@ main p { margin: 0 0 16px; }
   gap: 28px 24px;
   margin-top: 30px;
 }
-/* 4 cards on the first row, 3 centred on the second */
+/* 4 cards per row */
 .areas-4 .area { grid-column: span 2; text-align: center; }
-.areas-4 .area:nth-child(5) { grid-column: 2 / span 2; }
 .area-title {
   display: inline-block;
   font-size: 19px;
@@ -190,7 +189,7 @@ figcaption { margin-top: 10px; font-size: 14px; font-style: italic; color: #777;
 /* ---------- Small screens ---------- */
 @media (max-width: 860px) {
   .areas-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .areas-4 .area, .areas-4 .area:nth-child(5) { grid-column: auto; }
+  .areas-4 .area { grid-column: auto; }
 }
 @media (max-width: 640px) {
   .id-row { flex-direction: column-reverse; text-align: center; }
