@@ -6,7 +6,7 @@ math: true
 code: https://github.com/MRDanesh/hydro-milp-scheduling
 glance:
   problem: "A hydro plant with a small reservoir can hold water back when electricity is cheap and release it when it is expensive. When should each turbine run, and how much water should it use?"
-  role: "Self-directed project: data pipeline, MILP formulation in Pyomo, linearization, uncertainty study and historical back-test."
+  role: "Data pipeline, MILP formulation in Pyomo, linearization, uncertainty study and historical back-test."
   methods: "Mixed-integer linear programming (Pyomo; HiGHS, Gurobi), piecewise-linear turbine curves, fixed-point iteration for the head, log-AR(1) inflow scenarios with Monte Carlo, rolling-horizon re-optimization."
   outcome: "Using the reservoir raises weekly revenue by 26% over run-of-river, and by 15 to 35% over 50 random inflow scenarios. A daily re-planning loop with a naive inflow forecast keeps 99.4% of the perfect-foresight revenue over four historical weeks."
 ---

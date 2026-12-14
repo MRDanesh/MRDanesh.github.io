@@ -12,13 +12,13 @@
   poster: /images/project-videos/triso-poster.jpg
   summary: Ongoing work on how radionuclides are released from TRISO fuel particles and move through the surrounding fuel matrix, using a coupled particle–matrix model built in PorePy.
 
-- card: Contaminant removal in porous media
+- card: Digital twin for contaminant removal
   url: /research/porous-flow/
   venue: Ongoing research, McMaster University
   thumb: /images/thumbs/porous-flow.jpg
   video: /images/home/area-porous-media.mp4
   poster: /images/home/area-porous-media-poster.jpg
-  summary: Ongoing work on flushing a contaminant out of heterogeneous porous media, combining flow-cell experiments, simulations, a neural-operator surrogate, and model predictive control.
+  summary: A digital twin for flushing contaminants from heterogeneous porous media, combining flow-cell experiments, simulations, a neural-operator surrogate, permeability inference, and model predictive control.
 
 - card: Mixing in yield-stress fluids
   url: /research/yield-stress-mixing/
@@ -44,13 +44,13 @@
   poster: /images/project-videos/jet-emulsion-single-poster.jpg
   summary: Nozzle and mixing-chamber models of a dual-shear-gun system for conditioning drilling fluids, with SINTEF, and an iterative strategy that refines the emulsion over repeated passes.
 
-- card: Melting in phase-change materials
+- card: Solar-panel thermal design with phase-change cooling
   url: /research/pcm-melting/
   venue: Research project, Concordia University, 2025
   thumb: /images/thumbs/pcm-melting.jpg
   video: /images/project-videos/pcm-melting.mp4
   poster: /images/project-videos/pcm-melting-poster.jpg
-  summary: A benchmark for melting in phase-change materials heated from above, used to compare embedded conductor layouts for thermal management.
+  summary: Thermal design of solar panels using phase-change liquid cooling and high-conductivity heat spreaders to redistribute heat and improve latent-heat use.
 
 - card: Viscoelastic hollow droplets
   url: /research/hollow-droplets/
@@ -76,7 +76,6 @@
 
 - card: Robust PCA for corrupted flow data
   url: /research/rpca-denoising/
-  venue: Self-directed project
   thumb: /images/rpca/rpca-topic-poster.jpg
   video: /images/rpca/rpca-topic.mp4
   poster: /images/rpca/rpca-topic-poster.jpg
@@ -84,7 +83,6 @@
 
 - card: Sparse and physics-informed flow reconstruction
   url: /research/sparse-pinns/
-  venue: Self-directed project
   thumb: /images/thumbs/sparse-pinns-reconstruction.jpg
   video: /images/home/area-data-driven.mp4
   poster: /images/home/area-data-driven-poster.jpg
@@ -92,7 +90,6 @@
 
 - card: Reduced-order models for periodic flows
   url: /research/pod-dmd/
-  venue: Self-directed project
   thumb: /images/thumbs/pod-dmd-modes.jpg
   video: /images/project-videos/pod-dmd.mp4
   poster: /images/project-videos/pod-dmd-poster.jpg
@@ -148,6 +145,5 @@
 
 - card: Hydropower scheduling with MILP
   url: /research/hydro-scheduling/
-  venue: Self-directed project
   thumb: /images/optimization/hydro-thumb.png
   summary: Weekly scheduling of a small hydro plant with a reservoir and two turbines in the Ontario day-ahead market, written as a mixed-integer linear program and tested on real prices and river flows.

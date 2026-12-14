@@ -4,7 +4,7 @@ title: Sparse and Physics-Informed Reconstruction of Fluid Flows
 permalink: /research/sparse-pinns/
 glance:
   problem: "Reconstruct a full flow field from a few sensors."
-  role: "Self-directed project."
+  role: "Sparse-regression and physics-informed reconstruction models, training, and evaluation."
   methods: "Sparse snapshot regression (LASSO), physics-informed neural network enforcing Navier–Stokes."
   outcome: "About 2% error from 8 noisy sensors with the sparse method; a PINN that recovers velocity and pressure from 30 measured points."
 code: https://github.com/MRDanesh/Sparse_PINNs

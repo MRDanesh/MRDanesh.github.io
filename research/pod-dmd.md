@@ -4,7 +4,7 @@ title: "Interpretable Reduced-Order Model for Periodic Flows: POD Oscillators vs
 permalink: /research/pod-dmd/
 glance:
   problem: "Predict periodic flows quickly with interpretable reduced-order models."
-  role: "Self-directed project."
+  role: "POD and DMD model development, forecasting, and evaluation."
   methods: "POD with harmonic regression of the modal coefficients, rank-4 DMD."
   outcome: "Both models forecast the unseen 30% of the cylinder wake with about 3% error using only four modes."
 code: https://github.com/MRDanesh/POD_DMD

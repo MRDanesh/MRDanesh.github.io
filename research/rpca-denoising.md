@@ -6,7 +6,7 @@ math: true
 code: https://github.com/MRDanesh/RPCA_denoising
 glance:
   problem: "Experimental flow fields such as PIV contain outliers and missing vectors that ruin POD and DMD."
-  role: "Self-directed re-implementation of Scherl et al., Phys. Rev. Fluids 5, 054401 (2020)."
+  role: "Re-implementation and evaluation of the method in Scherl et al., Phys. Rev. Fluids 5, 054401 (2020)."
   methods: "Robust principal component analysis (principal component pursuit, inexact ALM), POD, exact DMD."
   outcome: "With 10% of the velocity data corrupted, the filtered field is within 0.4% of the clean field, and the DMD noise damping drops by a factor of about 235."
 ---

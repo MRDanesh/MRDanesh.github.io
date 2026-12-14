@@ -13,7 +13,7 @@
   intro: >-
     Full simulations are often too slow to run inside a control loop, and in practice we only see a flow
     through a few sensors. I use scientific machine learning and reduced-order models to predict and
-    control flows under these limits, from neural-operator surrogates and online inference of hidden
+    control flows under these limits, from digital twins, neural-operator surrogates, and online inference of hidden
     properties to sparse reconstruction, physics-informed neural networks, modal decompositions, and
     reinforcement learning.
   projects:
@@ -52,8 +52,8 @@
   intro: >-
     How much heat a system carries often depends on flows that are hard to control, from convection
     rolls to moving melting fronts. I use simulations and reinforcement learning to understand and steer
-    these flows, for example by changing the temperature pattern of a heater or by embedding
-    high-conductivity material in a phase-change material.
+    these flows, for example by changing the temperature pattern of a heater or designing solar-panel
+    cooling systems with phase-change liquids and high-conductivity heat spreaders.
   projects:
     - /research/rl-convection/
     - /research/pcm-melting/
@@ -68,8 +68,8 @@
   snap_alt: Contaminant plume in a flow-cell experiment next to the matching OpenFOAM simulation
   intro: >-
     Flow through porous materials controls how contaminants are flushed out of the ground and how
-    radionuclides could escape from nuclear fuel. I combine flow-cell experiments, simulations, and
-    coupled multi-scale models to understand and control transport through heterogeneous porous media.
+    radionuclides could escape from nuclear fuel. I combine digital twins, flow-cell experiments,
+    simulations, and coupled multi-scale models to understand and control transport through heterogeneous porous media.
   projects:
     - /research/porous-flow/
     - /research/triso/

@@ -1,17 +1,17 @@
 ---
 layout: project
-title: Learning and Controlling Contaminant Removal in Heterogeneous Porous Media
+title: Digital Twin for Contaminant Removal in Heterogeneous Porous Media
 permalink: /research/porous-flow/
 glance:
   problem: "Flush a contaminant out of heterogeneous porous media with as little water as possible, when the permeability is unknown."
-  role: "Simulations, bench-scale experiments, and the data-driven control framework."
+  role: "Digital-twin development, simulations, bench-scale experiments, and the data-driven control framework."
   methods: "GPU-accelerated Julia (CUDA) solver, OpenFOAM, Fourier neural operator surrogate, permeability inference from sparse sensors, model predictive control."
   outcome: "Ongoing research; simulations validated against flow-cell experiments."
 ---
 
 *Ongoing research at McMaster University.*
 
-How fast a contaminant can be flushed out of the ground depends on a permeability field that we cannot see. In this project we study contaminant removal in a five-spot setup: clean fluid is injected at the centre and pushes the contaminant towards four corner outlets that can each be opened or closed. We run the experiments in a transparent cell whose engraved gap sets the permeability, and the simulations in OpenFOAM.
+How fast a contaminant can be flushed out of the ground depends on a permeability field that we cannot see. This project develops a digital twin of a five-spot contaminant-removal system: clean fluid is injected at the centre and pushes the contaminant towards four corner outlets that can each be opened or closed. We run the experiments in a transparent cell whose engraved gap sets the permeability, and the simulations in OpenFOAM.
 
 <figure class="fig-narrow">
   <img src="/images/porous-flow/experimental.jpg" alt="Experimental setup with a camera above a transparent cell and a syringe pump" loading="lazy">
