@@ -164,6 +164,7 @@ figcaption { margin-top: 10px; font-size: 14px; font-style: italic; color: #777;
 .fig-narrow { max-width: 520px; }
 .fig-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .fig-pair figure { margin: 0; }
+.pcm-comparison-animation { width: 75%; height: auto; }
 .project-nav {
   max-width: var(--prose);
   margin: 56px auto 0;

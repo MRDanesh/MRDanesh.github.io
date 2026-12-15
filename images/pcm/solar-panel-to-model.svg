@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 670" role="img" aria-labelledby="title description">
+  <title id="title">Solar panel with phase-change backing and extracted model problem</title>
+  <desc id="description">Panel a shows a photovoltaic module above a PCM enclosure with embedded heat conductors. A dashed rectangle marks a representative half-period, from the centre of one vertical conductor to the midpoint between conductors. Panel b shows the corresponding two-dimensional top-heated model with a fixed-temperature top plate, a side, top and bottom conductor for case TLB, symmetry boundaries and an adiabatic bottom.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="#1b1b1b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="sun-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M1 1 L9 5 L1 9" fill="none" stroke="#00a1ff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <style>
+      text { font-family: "Times New Roman", Times, serif; fill: #101010; }
+      .panel { font-size: 27px; font-weight: bold; }
+      .label { font-size: 22px; }
+      .pcm-label { fill: #ffffff; }
+      .small { font-size: 19px; }
+      .caption { font-size: 18px; }
+      .line { fill: none; stroke: #1b1b1b; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .fine { fill: none; stroke: #1b1b1b; stroke-width: 1.55; stroke-linecap: round; stroke-linejoin: round; }
+      .sym { fill: none; stroke: #555; stroke-width: 1.7; stroke-dasharray: 8 7; }
+    </style>
+  </defs>
+  <rect width="1200" height="670" fill="#fff"/>
+  <text x="38" y="52" class="panel">(a)</text>
+  <text x="643" y="52" class="panel">(b)</text>
+
+  <!-- (a) An isometric PV–PCM assembly. The front face shows the conductor network. -->
+  <path d="M206 75 L235 139 M275 67 L306 137 M344 70 L374 137" fill="none" stroke="#00a1ff" stroke-width="2.4" marker-end="url(#sun-arrow)"/>
+  <text x="75" y="103" class="label">Solar irradiation</text>
+  <path d="M135 144 L455 144 L532 223 L212 223 Z" fill="#d5d5d5" stroke="#161616" stroke-width="2.2"/>
+  <path d="M135 144 L212 223 M199 144 L276 223 M263 144 L340 223 M327 144 L404 223 M391 144 L468 223 M455 144 L532 223 M160 170 H480 M186 197 H506" fill="none" stroke="#929292" stroke-width="1.8"/>
+  <path d="M135 144 L212 223 L212 246 L135 167 Z" fill="#d5d5d5" stroke="#161616" stroke-width="2"/>
+  <path d="M212 223 H532 V246 H212 Z" fill="#d5d5d5" stroke="#161616" stroke-width="2"/>
+  <path d="M135 167 L212 246 V426 L135 347 Z" fill="#929292" stroke="#161616" stroke-width="2.2"/>
+  <path d="M212 246 H532 V426 H212 Z" fill="#929292" stroke="#161616" stroke-width="2.2"/>
+
+  <!-- TLB-like heat conductors visible through the enclosure -->
+  <path d="M212 254 H532 M212 418 H532 M312 254 V418 M482 254 V418" fill="none" stroke="#5e5e5e" stroke-width="10"/>
+  <path d="M212 246 H532 V426 H212 Z" fill="none" stroke="#161616" stroke-width="2.2"/>
+  <text x="352" y="348" class="label pcm-label" text-anchor="middle">PCM</text>
+
+  <!-- Extraction interval: conductor mid-plane to the next mid-gap -->
+  <path d="M312 246 V426 M397 246 V426 M312 246 H397 M312 426 H397" fill="none" stroke="#00a1ff" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <path d="M312 448 H397 M312 440 V456 M397 440 V456" class="fine"/>
+  <text x="354" y="481" class="small" text-anchor="middle">half-period</text>
+
+  <!-- Publication-style callouts -->
+  <text x="500" y="111" class="label">PV module</text>
+  <path d="M523 117 Q515 143 471 161" class="fine" marker-end="url(#arrow)"/>
+  <text x="44" y="327" class="label">PCM enclosure</text>
+  <path d="M183 333 Q196 334 209 342" class="fine" marker-end="url(#arrow)"/>
+  <text x="63" y="505" class="label">Embedded conductors</text>
+  <path d="M242 493 Q279 463 310 398" class="fine" marker-end="url(#arrow)"/>
+  <text x="424" y="496" class="small">selected model domain</text>
+  <path d="M472 477 Q432 451 397 392" class="fine" marker-end="url(#arrow)"/>
+
+  <!-- Mapping to the model: simple arrow rather than a decorative connector -->
+  <path d="M568 332 H624" class="line" marker-end="url(#arrow)"/>
+
+  <!-- (b) Simplified model. PCM W/H = 0.5; conductors shown for TLB. -->
+  <text x="810" y="101" class="label" text-anchor="middle">T = Tₕ</text>
+  <path d="M810 108 V134" class="fine" marker-end="url(#arrow)"/>
+  <path d="M741 133 H893 V156 H741 Z" fill="#d5d5d5" stroke="#161616" stroke-width="2"/>
+  <path d="M750 166 H893 V452 H750 Z" fill="#929292" stroke="#161616" stroke-width="2"/>
+  <path d="M741 156 H750 V462 H741 Z M750 156 H893 V166 H750 Z M750 452 H893 V462 H750 Z" fill="#5e5e5e" stroke="#161616" stroke-width="1.4"/>
+  <text x="817" y="309" class="label pcm-label" text-anchor="middle">PCM</text>
+  <path d="M741 122 V474 M893 122 V474" class="sym"/>
+  <text x="652" y="255" class="small">symmetry</text>
+  <path d="M727 262 H737" class="fine" marker-end="url(#arrow)"/>
+  <text x="927" y="255" class="small">symmetry</text>
+  <path d="M924 262 H897" class="fine" marker-end="url(#arrow)"/>
+  <text x="928" y="359" class="small">conductor</text>
+  <path d="M919 366 Q888 389 865 446" class="fine" marker-end="url(#arrow)"/>
+
+  <!-- Adiabatic boundary and dimensions -->
+  <path d="M736 472 H897 M745 478 L738 490 M767 478 L760 490 M789 478 L782 490 M811 478 L804 490 M833 478 L826 490 M855 478 L848 490 M877 478 L870 490 M899 478 L892 490" class="fine"/>
+  <text x="807" y="519" class="small" text-anchor="middle">∂T/∂y = 0</text>
+  <path d="M750 544 H893" class="fine" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="821" y="572" class="small" text-anchor="middle">W</text>
+  <path d="M1074 166 V452" class="fine" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="1093" y="315" class="small">H</text>
+  <text x="974" y="542" class="small">W/H = 0.5</text>
+
+  <path d="M38 592 H1163" stroke="#aaa" stroke-width="1"/>
+  <text x="38" y="621" class="caption">(a) A PV module backed by a PCM enclosure with conductive inserts; the dashed region marks one representative half-period.</text>
+  <text x="38" y="647" class="caption">(b) The idealized top-heated domain (TLB shown). The N, L and TL cases omit one or more conductors. Schematics are not to scale.</text>
+</svg>
