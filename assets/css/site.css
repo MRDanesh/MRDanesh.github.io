@@ -164,6 +164,9 @@ figcaption { margin-top: 10px; font-size: 14px; font-style: italic; color: #777;
 .fig-narrow { max-width: 520px; }
 .fig-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .fig-pair figure { margin: 0; }
+.results-table { margin: 0 auto 28px; border-collapse: collapse; font-size: 15px; }
+.results-table th, .results-table td { padding: 7px 18px; text-align: left; border-bottom: 1px solid var(--line); }
+.results-table th { border-bottom: 2px solid #555; font-weight: 500; color: #2a2a2a; }
 .pcm-comparison-animation { width: 75%; height: auto; }
 .project-nav {
   max-width: var(--prose);
