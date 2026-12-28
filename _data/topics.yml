@@ -130,8 +130,8 @@
   title: Optimization
   page_title: Optimization and scheduling
   url: /research/optimization/
-  snap: /images/optimization/hydro-thumb.png
-  snap_alt: Electricity price and reservoir storage over one week of optimized hydropower scheduling
+  snap: /images/optimization/cascade-thumb.png
+  snap_alt: Electricity price, plant output and the storage of two reservoirs over one week of optimized cascade scheduling
   intro: >-
     Many engineering decisions are on/off choices tied together over time: when to start a machine,
     how long to keep it running, and how to share a limited resource between hours. I write these
