@@ -7,8 +7,8 @@ code: https://github.com/MRDanesh/hydro-milp-scheduling
 glance:
   problem: "Two hydro plants share one river: the water that leaves the upper plant reaches the lower one a few hours later. When should each of the four turbines run, how much water should each one use, and is it worth planning both plants as one system?"
   role: "Data pipeline, MILP formulation in Pyomo for one or two plants, linearization of the turbine and head physics, comparison of planning strategies, and independent checks of the solutions."
-  methods: "Mixed-integer linear programming (Pyomo, HiGHS), multi-reservoir water balance with travel-time delays, piecewise-linear turbine curves, successive linearization of the head, nonlinear re-scoring of every schedule."
-  outcome: "Using the two reservoirs raises weekly revenue by 19% over run-of-river operation in the main week and by 14% over four weeks. Planning both plants as one system adds a further 0.1 to 0.9%, most when the downstream reservoir is small and would otherwise spill."
+  methods: "Mixed-integer linear programming (Pyomo, HiGHS), multi-reservoir water balance with travel-time delays, piecewise-linear turbine curves, successive linearization of the head, nonlinear re-scoring of every schedule, rolling-horizon back-test with an inflow forecast."
+  outcome: "Using the two reservoirs raises weekly revenue by 19% over run-of-river operation in the main week and by 14% over four weeks. Planning both plants as one system adds a further 0.1 to 0.9%, most when the downstream reservoir is small and would otherwise spill. Re-planned every day with a forecast instead of perfect knowledge of the river, the joint plan still earns 99.7% of the perfect-foresight value."
 ---
 
 Electricity prices in Ontario change every hour. They peak in the morning and evening, drop at night, and drop further at weekends. A hydro plant with a reservoir can use this: it holds river water back while prices are low and turns it into electricity when they are high. Rivers often have several plants in a row, and then the water that leaves one plant is the inflow of the next. The same water makes electricity twice, but the plants are no longer independent. If the upper plant releases a lot of water at once, the lower plant may not be able to use it and has to spill it.
@@ -170,8 +170,38 @@ Over the four weeks of November, the reservoirs are worth 14.1% (\\$234,249 agai
 
 The gain is small because the separate plans already give plant B a perfect view of what A will release, and B can use its own reservoir to absorb most of A's large steps. Planning together matters when B has little room to absorb them. With only 0.1 hm³ of usable storage at B, the separate plans spill 1.0 hm³ at B during the week, the joint plan halves this, and the gain rises to 0.86%. In practice, where the lower plant does not know the upper plant's plan in advance, or where the plants have different owners, coordination would be worth more. The solver stops within 0.05% of the optimum, so differences below about 0.1% should not be read as meaningful.
 
+## Planning with a forecast: a four-week back-test
+
+All the results above assume perfect foresight: the whole week's river flow is known when the plan is made. A real operator only knows the flow up to now. To see what this costs, I ran the four weeks of November again with daily re-planning (a rolling horizon). Every day at midnight:
+
+1. forecast the flow at Galt from now to the end of the week (the side streams are 25% of the same forecast);
+2. plan both plants from now to the end of the week, with the storages, unit states and water in the river of this moment;
+3. apply only the first 24 hours of the plan to the **real** river flow: if the real flow would empty a reservoir, turbine flow is cut, and if it would overfill one, the extra water is spilled;
+4. carry the real state into the next day: both storages, the status of every unit and how long it has had it (so the minimum up and down times hold across midnight), and the three hours of water still travelling from A to B.
+
+Because a wrong forecast can make the end-of-week targets impossible to reach, they become soft in these plans: missing water costs \$100,000/hm³. Every week ends with a different amount of water, so each result is scored as real revenue plus the value of the water left (or minus the water missing) at a careful low price, the 25th percentile of the week. Water in reservoir A counts at A and B, water in B and in the river at B only. The perfect-foresight plans are scored in the same way.
+
+The forecast is **persistence**: every future hour gets the last observed flow. It is the simplest forecast there is, and a fair baseline. A second run uses the real flow as the "forecast", to separate the effect of the forecast from the effect of re-planning.
+
+<table class="results-table">
+  <thead><tr><th>One joint plan, re-planned daily</th><th>Nov 3</th><th>Nov 10</th><th>Nov 17</th><th>Nov 24</th><th>Four weeks</th></tr></thead>
+  <tbody>
+    <tr><td>Persistence forecast</td><td>99.0%</td><td>99.9%</td><td>99.9%</td><td>100.0%</td><td>99.71% (\$233,574)</td></tr>
+    <tr><td>Real flow as forecast</td><td>100.0%</td><td>100.0%</td><td>100.0%</td><td>100.0%</td><td>100.00% (\$234,259)</td></tr>
+  </tbody>
+</table>
+
+<figure>
+  <img src="/images/optimization/cascade-backtest.png" alt="Percentage of perfect-foresight value reached by daily re-planning with a persistence forecast and with the real flow, and the gain of joint planning in each setting" loading="lazy">
+  <figcaption>Left: value of the joint plan with daily re-planning, as a percentage of one perfect-foresight plan per week (the axis starts at 98%). Run-of-river reaches 87.6%. Right: gain of one joint plan over separate plans in each setting, over four weeks.</figcaption>
+</figure>
+
+Daily re-planning loses very little. With the real flow as forecast it matches the one-shot plans (100.00%), so the re-planning itself is sound. With persistence, the joint plan reaches 99.71% of perfect foresight and keeps 97.7% of what the reservoirs are worth over run-of-river operation. Each morning the plan starts from the real storage, so a wrong forecast is corrected within a day, and the timing of the releases is set mostly by prices, which do not depend on the forecast. Almost all the loss is in two weeks with rain. In the first week, the rain of November 5 arrived while reservoir A was already being filled for the high prices ahead. The forecast did not expect it, A reached its upper limit and spilled 0.15 hm³, and the week reached 99.0% of perfect foresight. In the last week, the forecast missed the rain again and reservoir A ended 0.47 hm³ above its target. That water is still worth something next week, but the revenue of the week was 3% lower. Without the value of the water left, the daily joint plan earns 98.9% of the perfect-foresight revenue. Turbine flow had to be cut in only one run (separate plans, plant B, 0.002 hm³), and no unit ever ran below its minimum flow.
+
+Planning together pays as much with a forecast as with perfect foresight: 0.36% with persistence against 0.34%. A forecast that knows about rain, from weather data, is the obvious way to recover the rest.
+
 ## Checking the model
 
-A model can be wrong in ways that its own output does not show, so the code checks it from outside. The saved plans of both strategies are replayed hour by hour in plain Python, without Pyomo: the delayed water balance, the storage limits and end targets, the flow limits and the minimum up and down times all hold. With plant B removed, the cascade code gives the same optimum as a separate single-plant model. Both strategies leave the same water in reservoir A and in the river, and the joint plan is never worse than the separate one.
+A model can be wrong in ways that its own output does not show, so the code checks it from outside. The saved plans of both strategies are replayed hour by hour in plain Python, without Pyomo: the delayed water balance, the storage limits and end targets, the flow limits and the minimum up and down times all hold. With plant B removed, the cascade code gives the same optimum as a separate single-plant model. Both strategies leave the same water in reservoir A and in the river, and the joint plan is never worse than the separate one. For the back-test, the real hourly operation of every run is replayed with the measured river flow and obeys the delayed water balance and the storage limits, and the forecast uses only flows observed before the moment it is made.
 
-The plants are invented, the side-stream inflow is assumed, and prices and inflows are treated as known for the whole week. The numbers therefore show how a cascade of this kind behaves, not the revenue of a real one. Natural next steps are a measured inflow for the side streams, a travel time that changes with the flow, price and inflow scenarios, and a value for all the water left at the end of the week instead of fixed targets.
+The plants are invented, the side-stream inflow is assumed, and prices are treated as known for the whole week (in the back-test as well as in the weekly plans). The numbers therefore show how a cascade of this kind behaves, not the revenue of a real one. Natural next steps are a measured inflow for the side streams, a travel time that changes with the flow, a forecast that uses rainfall, price forecasts, and a value for all the water left at the end of the week instead of fixed targets.

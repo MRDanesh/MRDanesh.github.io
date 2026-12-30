@@ -146,4 +146,4 @@
 - card: Hydropower cascade scheduling with MILP
   url: /research/hydro-scheduling/
   thumb: /images/optimization/cascade-thumb.png
-  summary: Weekly scheduling of two hydro plants on one river in the Ontario day-ahead market, written as a mixed-integer linear program with travel-time delays and tested on real prices and river flows.
+  summary: Weekly scheduling of two hydro plants on one river in the Ontario day-ahead market, written as a mixed-integer linear program with travel-time delays, tested on real prices and river flows and back-tested with daily re-planning from an inflow forecast.
